@@ -1,0 +1,82 @@
+# =========================
+# Unity Generated Folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# =========================
+# MemoryCaptures
+# =========================
+MemoryCaptures/
+
+# =========================
+# Asset meta data backup
+# =========================
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# =========================
+# Visual Studio / Rider
+# =========================
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Unity Cache
+# =========================
+/Cache/
+
+# =========================
+# Addressables
+# =========================
+/ServerData/
+
+# =========================
+# Streaming Assets (optional large files)
+# =========================
+Assets/StreamingAssets/*.bin
+Assets/StreamingAssets/*.json
+
+# =========================
+# Crash Reports
+# =========================
+sysinfo.txt
+
+# =========================
+# JetBrains Rider
+# =========================
+.idea/
+
+# =========================
+# Logs
+# =========================
+*.log
